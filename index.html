@@ -1,0 +1,650 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Ryan Haas — Ph.D. Candidate in Sociocultural Anthropology and afterschool educator in Los Angeles. A partnership opportunity for afterschool programs and community spaces.">
+<title>Ryan Haas — Partnership Opportunity</title>
+<link rel="canonical" href="https://ryanahaas.github.io/partnership-b/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ryanahaas.github.io/partnership-b/">
+<meta property="og:title" content="Ryan Haas — Partnership Opportunity">
+<meta property="og:description" content="An experienced afterschool educator and Ph.D. candidate offering up to 25 hours a week of no-cost volunteer support to an afterschool program or community space.">
+<meta property="og:image" content="https://ryanahaas.github.io/partnership-b/craft-table-illustration.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Newsreader:opsz,wght@6..72,200..800&display=swap">
+<style>
+  :root {
+    color-scheme: light;
+    --paper: #F3F6F0;
+    --panel: #FFFFFF;
+    --ink: #1E2A26;
+    --soft: #55625C;
+    --faint: #87918C;
+    --rule: #DFE5DD;
+    --green: #2B6A49;   --green-tint: #DDEBDF;
+    --ochre: #E3A835;   --ochre-tint: #F8EBCB;  --ochre-ink: #3F2D05;
+    --blue: #2D5C93;    --blue-tint: #DDE7F3;
+    --focus: #B4501E;
+    --display: "Bricolage Grotesque", "Trebuchet MS", "Segoe UI", sans-serif;
+    --body: "Atkinson Hyperlegible", "Helvetica Neue", Arial, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--paper); color: var(--ink);
+    font-family: var(--body); font-size: 1.0625rem; line-height: 1.6;
+  }
+  a { color: inherit; text-decoration: underline; text-underline-offset: 0.18em; text-decoration-thickness: 1px; }
+  a:focus-visible, button:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; border-radius: 4px; }
+  h1, h2, h3, p, ul { margin: 0; }
+  ul { padding: 0; list-style: none; }
+  img { display: block; max-width: 100%; }
+
+  .wrap { max-width: 58rem; margin: 0 auto; padding: 2.25rem 1.25rem 3rem; }
+
+  /* ---- who ---- */
+  .who { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 1.4rem; align-items: center; }
+  .who .shot { position: relative; width: 7.5rem; height: 7.5rem; border-radius: 16px; overflow: hidden; }
+  .who .shot img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 14%; }
+  .who h1 { font-family: var(--display); font-weight: 700; font-size: 2.5rem; line-height: 1.05; letter-spacing: -0.015em; }
+  .who h1 .deg { font-weight: 500; font-size: 0.5em; letter-spacing: 0; white-space: nowrap; }
+  .who .cred { margin-top: 0.45rem; font-weight: 700; line-height: 1.4; }
+  .who .cred span { display: block; }
+  .who .also { color: var(--soft); line-height: 1.4; }
+  .who .reach { text-align: right; line-height: 1.7; white-space: nowrap; }
+  .who .reach a { display: block; }
+
+  /* ---- tabs ---- */
+  .tabs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.4rem; margin-top: 2rem; }
+  .tab {
+    appearance: none; border: 0; cursor: pointer; text-align: left;
+    font-family: var(--display); font-weight: 600; font-size: 1.2rem; line-height: 1.2;
+    padding: 1rem 1.1rem 1.05rem; border-radius: 12px 12px 0 0; color: var(--ink);
+  }
+  .tab[data-c="green"] { background: var(--green-tint); }
+  .tab[data-c="ochre"] { background: var(--ochre-tint); }
+  .tab[data-c="blue"]  { background: var(--blue-tint); }
+  .tab[data-c="green"][aria-selected="true"] { background: var(--green); color: #fff; }
+  .tab[data-c="ochre"][aria-selected="true"] { background: var(--ochre); color: var(--ochre-ink); }
+  .tab[data-c="blue"][aria-selected="true"]  { background: var(--blue); color: #fff; }
+  .tab:hover:not([aria-selected="true"]) { filter: brightness(0.96); }
+
+  .panel { background: var(--panel); border-radius: 0 0 14px 14px; padding: 2.4rem 2.4rem 2.6rem; border-top: 6px solid var(--c); }
+  .panel[data-c="green"] { --c: var(--green); --tint: var(--green-tint); }
+  .panel[data-c="ochre"] { --c: var(--ochre); --tint: var(--ochre-tint); }
+  .panel[data-c="blue"]  { --c: var(--blue);  --tint: var(--blue-tint); }
+  .js .panel[hidden] { display: none; }
+  .panel + .panel { margin-top: 1.5rem; }
+  .js .panel + .panel { margin-top: 0; }
+  .panel-name { font-family: var(--display); font-weight: 700; font-size: 1.5rem; margin-bottom: 1.2rem; }
+  .js .panel-name { display: none; }
+
+  /* ---- content ---- */
+  .lead { font-family: var(--display); font-weight: 500; font-size: clamp(1.3rem, 2.5vw, 1.55rem); line-height: 1.32; letter-spacing: -0.01em; max-width: 31em; }
+  .lead-row { display: grid; grid-template-columns: minmax(0, 1fr) 11.5rem; gap: 2rem; align-items: center; }
+  .lead-row img { border-radius: 12px; aspect-ratio: 1; object-fit: cover; width: 100%; }
+  .lead-row p + p { margin-top: 0.9rem; }
+  .lead-row.wide { grid-template-columns: minmax(0, 1fr) 16rem; }
+  .lead-row img.illo { aspect-ratio: auto; border-radius: 0; }
+  .plain { color: var(--soft); max-width: 36em; }
+
+  .facts { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); margin-top: 1.9rem; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); }
+  .facts li { padding: 0.95rem 1rem 1rem 0; }
+  .facts li + li { padding-left: 1rem; border-left: 1px solid var(--rule); }
+  .facts strong { display: block; font-family: var(--display); font-weight: 700; font-size: 1.3rem; line-height: 1.2; }
+  .facts span { display: block; color: var(--soft); font-size: 0.95rem; line-height: 1.35; margin-top: 0.15rem; }
+
+  .picture { margin: 2rem 0 0; }
+  .picture img { width: 100%; border-radius: 12px; }
+  .picture.illo img { border-radius: 0; max-width: 34rem; margin: 0 auto; }
+
+  .secs { margin-top: 2rem; }
+  .facts + .secs { margin-top: 0.4rem; }
+  .facts + .secs .sec:first-child { border-top: 0; }
+  .sec { display: grid; grid-template-columns: 12.5rem minmax(0, 1fr); gap: 0 2rem; padding: 1.5rem 0; border-top: 1px solid var(--rule); }
+  .sec:last-child { padding-bottom: 0; }
+  .sec h2 { font-family: var(--display); font-weight: 600; font-size: 1.2rem; line-height: 1.25; padding-top: 0.1rem; }
+  .sec p { max-width: 36em; }
+  .sec p + p, .sec p + ul, .sec ul + p, .sec blockquote + p { margin-top: 0.8rem; }
+  .jump { appearance: none; background: none; border: 0; padding: 0; font: inherit; font-weight: 700; color: var(--c); cursor: pointer; text-decoration: underline; text-underline-offset: 0.18em; }
+  .panel[data-c="ochre"] .jump { color: var(--ochre-ink); }
+
+  .with-sketch { display: grid; grid-template-columns: minmax(0, 1fr) 9.5rem; grid-template-areas: "text text" "list art"; grid-template-rows: auto auto; gap: 0 1.5rem; align-items: center; }
+  .with-sketch > p { grid-area: text; }
+  .with-sketch > ul { grid-area: list; }
+  .with-sketch > img { grid-area: art; }
+  .trio { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem; }
+  .duo { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem 2rem; }
+  .trio h3, .duo h3 { font-size: 1rem; font-weight: 700; margin-bottom: 0.3rem; }
+  .dots li, .checks li, .nos li { position: relative; padding: 0.14rem 0 0.14rem 1.4rem; }
+  .dots li::before { content: ""; position: absolute; left: 0.2rem; top: 0.78em; width: 0.45rem; height: 0.45rem; border-radius: 50%; background: var(--c); }
+  .checks li::before { content: "✓"; position: absolute; left: 0; font-weight: 700; color: var(--green); }
+  .nos li::before { content: "✕"; position: absolute; left: 0; font-weight: 700; color: var(--soft); }
+  .checks.two { columns: 2; column-gap: 2rem; }
+  .checks.two li { break-inside: avoid; }
+
+  blockquote { margin: 1.1rem 0 0; padding: 0.9rem 1.2rem; background: var(--tint); border-radius: 10px; font-family: var(--display); font-weight: 500; font-size: 1.3rem; line-height: 1.3; max-width: 24em; }
+
+  .job { display: grid; grid-template-columns: 5.6rem minmax(0, 1fr); gap: 0 1rem; padding: 0.95rem 0; border-top: 1px solid var(--rule); }
+  .job:first-child { border-top: 0; padding-top: 0; }
+  .job:last-child { padding-bottom: 0; }
+  .job .when { color: var(--faint); font-size: 0.95rem; padding-top: 0.12rem; font-variant-numeric: tabular-nums; }
+  .job h3 { font-size: 1.0625rem; font-weight: 700; line-height: 1.3; }
+  .job .where { color: var(--soft); font-size: 0.97rem; }
+  .job .what { margin-top: 0.3rem; }
+
+  .talk { margin-top: 2rem; background: var(--tint); border-radius: 12px; padding: 1.5rem 1.6rem 1.6rem; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 1rem 2rem; align-items: center; }
+  .talk h2 { font-family: var(--display); font-weight: 700; font-size: 1.45rem; line-height: 1.2; margin-bottom: 0.3rem; }
+  .talk .ways { line-height: 1.8; font-weight: 700; white-space: nowrap; }
+  .talk .ways a { display: block; }
+
+  .foot { margin-top: 1.5rem; color: var(--soft); font-size: 0.95rem; display: flex; flex-wrap: wrap; gap: 0.25rem 1.5rem; }
+
+  @media (max-width: 760px) {
+    .wrap { padding: 1.4rem 0.9rem 2.5rem; }
+    .who { grid-template-columns: auto minmax(0, 1fr); gap: 1rem; }
+    .who h1 { font-size: 2rem; }
+    .who .reach { grid-column: 1 / -1; text-align: left; display: flex; flex-wrap: wrap; gap: 0 1.25rem; }
+    .tabs { margin-top: 1.4rem; gap: 0.3rem; }
+    .tab { font-size: 0.98rem; padding: 0.7rem 0.65rem 0.75rem; }
+    .panel { padding: 1.5rem 1.15rem 1.7rem; }
+    .lead-row { grid-template-columns: 1fr; gap: 1.25rem; }
+    .lead-row.wide { grid-template-columns: 1fr; }
+    .lead-row img.illo { max-width: 100%; }
+    .facts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .facts li:nth-child(3) { padding-left: 0; border-left: 0; }
+    .facts li:nth-child(n+3) { border-top: 1px solid var(--rule); }
+    .sec { grid-template-columns: 1fr; gap: 0.5rem; padding: 1.3rem 0; }
+    .trio { grid-template-columns: 1fr; gap: 1rem; }
+    .with-sketch { grid-template-columns: minmax(0, 1fr) 8.5rem; grid-template-areas: "text text" "list art"; grid-template-rows: auto auto; gap: 0 0.9rem; align-items: center; }
+    .duo { grid-template-columns: 1fr; gap: 1rem; }
+    .checks.two { columns: 1; }
+    .job { grid-template-columns: 1fr; }
+    .talk { grid-template-columns: 1fr; }
+    blockquote { font-size: 1.15rem; }
+
+    /* phone pass: type scale, header alignment, images, list rhythm */
+    body { font-size: 1rem; line-height: 1.55; }
+    .who { align-items: stretch; }
+    .who .shot { width: 5.75rem; height: auto; min-height: 5.75rem; border-radius: 14px; }
+    .who .shot img { object-position: center 20%; }
+    .who h1 { margin-bottom: 0.3rem; }
+    .who .cred, .who .also { display: inline; font-weight: 400; color: var(--ink); }
+    .lead { font-size: 1.1rem; line-height: 1.42; }
+    .lead-row { gap: 1.1rem; }
+    .lead-row img:not(.illo) { display: none; }
+    .lead-row img.illo { aspect-ratio: auto; width: auto; max-width: min(100%, 20rem); margin: 0 auto; }
+    .facts { margin-top: 1.3rem; }
+    .facts strong { font-size: 1rem; }
+    .facts span { font-size: 0.9rem; }
+    .picture { margin-top: 1.3rem; }
+    .secs { margin-top: 1.3rem; }
+    .sec h2 { font-size: 1.15rem; }
+    .dots li, .checks li, .nos li { padding-top: 0.06rem; padding-bottom: 0.06rem; }
+    .talk { padding: 1.2rem 1.15rem 1.3rem; }
+    .talk h2 { font-size: 1.3rem; }
+  }
+  @media print {
+    body { background: #fff; font-size: 10.5pt; }
+    .tabs, .foot { display: none; }
+    .js .panel[hidden] { display: block; }
+    .js .panel-name { display: block; }
+    .panel { padding: 1rem 0; break-before: page; }
+    .panel:first-of-type { break-before: auto; }
+  }
+
+  html, body { overflow-x: clip; }
+  body { background: #fff; }
+  .panel { background: transparent; }
+  .lead-row.scene { grid-template-columns: minmax(0, 1fr) 21rem; }
+  .lead-row.scene img.illo { width: 31rem; max-width: none; margin: -1.5rem -10rem -1.5rem 0; }
+  main { isolation: isolate; }
+  .lead-row.craft img.illo { width: 27rem; margin: -1rem -6rem -1rem 0; }
+  .sec { position: relative; }
+  .float { position: absolute; max-width: none; pointer-events: none; opacity: 0.82; mix-blend-mode: multiply; transform: rotate(var(--r, 0deg)); }
+  @media (max-width: 1000px) { .float { display: none; } }
+  @media (max-width: 760px) {
+    .lead-row.scene, .lead-row.wide { grid-template-columns: 1fr; gap: 1.1rem; }
+    .lead-row.scene img.illo { width: 100%; max-width: 100%; margin: 0; }
+  }
+  @media print { .float { display: none; } }
+
+/* redesign */
+:root { --display: "Newsreader", Georgia, "Times New Roman", serif; }
+.wrap { max-width: 56rem; padding-top: 2.75rem; }
+
+/* header */
+.who h1 { font-weight: 500; font-size: 2.9rem; letter-spacing: -0.01em; }
+.who h1 .deg { font-weight: 400; }
+
+/* navigation: quiet, large, one accent */
+.tabs { display: flex; gap: 2.75rem; margin-top: 2.5rem; border-bottom: 1px solid var(--rule); }
+.tabs .tab, .tabs .tab[aria-selected="true"] { background: none; color: var(--soft); padding: 0.3rem 0 0.85rem; border-radius: 0; font-weight: 500; font-size: 1.5rem; border-bottom: 3px solid transparent; margin-bottom: -1px; }
+.tabs .tab[aria-selected="true"] { color: var(--ink); border-bottom-color: var(--green); }
+.tabs .tab:hover:not([aria-selected="true"]) { filter: none; color: var(--ink); }
+
+/* one accent colour on every tab; content aligned to the same left edge as the header */
+.panel, .panel[data-c] { --c: var(--green); --tint: #E9F1EA; border-top: 0; padding: 3rem 0 2.5rem; }
+.panel[data-c="ochre"] .jump { color: var(--green); }
+
+/* type */
+.lead { font-weight: 400; font-size: clamp(1.45rem, 2.5vw, 1.72rem); line-height: 1.32; letter-spacing: -0.005em; }
+.facts { margin-top: 2.5rem; }
+.facts strong { font-weight: 500; font-size: 1.5rem; }
+.sec h2 { font-weight: 600; font-size: 1.38rem; line-height: 1.22; padding-top: 0; }
+.talk h2 { font-weight: 600; font-size: 1.75rem; }
+
+/* rhythm: whitespace instead of a rule under every section */
+.secs { margin-top: 1.25rem; }
+.sec, .facts + .secs .sec:first-child { border-top: 0; padding: 2.1rem 0; }
+.job { border-top-color: #EDF0EC; }
+.talk { margin-top: 2.5rem; }
+
+/* illustrations: nearly level, full strength */
+.float { opacity: 0.92; transform: rotate(calc(var(--r, 0deg) * 0.3)); }
+
+@media (max-width: 760px) {
+  .wrap { padding-top: 1.4rem; }
+  .who h1 { font-size: 2.05rem; }
+  .tabs { gap: 1.1rem; margin-top: 1.5rem; justify-content: space-between; }
+  .tabs .tab, .tabs .tab[aria-selected="true"] { font-size: 1.1rem; line-height: 1.2; padding: 0.2rem 0 0.6rem; text-align: left; }
+  .panel, .panel[data-c] { padding: 1.6rem 0 1.5rem; }
+  .lead { font-size: 1.25rem; line-height: 1.36; }
+  .facts { margin-top: 1.4rem; }
+  .facts strong { font-size: 1.2rem; }
+  .sec, .facts + .secs .sec:first-child { padding: 1.4rem 0; }
+  .sec h2 { font-size: 1.3rem; }
+  .talk { margin-top: 1.6rem; }
+  .talk h2 { font-size: 1.4rem; }
+}
+</style>
+<script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="who">
+    <div class="shot"><img src="headshot.jpg" alt="Ryan Haas"></div>
+    <div>
+      <h1>Ryan Haas<span class="deg">, M.S.Ed.</span></h1>
+      <p class="cred">Ph.D. Candidate in Sociocultural Anthropology.</p>
+      <p class="also">Afterschool educator and community worker in Los Angeles.</p>
+    </div>
+    <p class="reach">
+      <a href="tel:+17147669602">(714) 766-9602</a>
+      <a href="mailto:ryanhaas@utexas.edu">ryanhaas@utexas.edu</a>
+      <a href="https://liberalarts.utexas.edu/anthropology/faculty/rh37887">UT Austin profile</a>
+    </p>
+  </header>
+
+  <div class="tabs" role="tablist" aria-label="Pages">
+    <button class="tab" role="tab" data-c="green" id="tab-partnership" aria-controls="panel-partnership" aria-selected="true">Partnership Opportunity</button>
+    <button class="tab" role="tab" data-c="ochre" id="tab-background" aria-controls="panel-background" aria-selected="false" tabindex="-1">My K–12 Background</button>
+    <button class="tab" role="tab" data-c="blue" id="tab-research" aria-controls="panel-research" aria-selected="false" tabindex="-1">About the Research</button>
+  </div>
+
+  <!-- ================= Partnership Opportunity ================= -->
+  <main>
+  <div class="panel" data-c="green" id="panel-partnership" role="tabpanel" aria-labelledby="tab-partnership">
+    <h2 class="panel-name">Partnership Opportunity</h2>
+
+    <div class="lead-row scene">
+      <p class="lead">I am looking to partner with a community space, organization or afterschool program. I would like to volunteer my skills and time for up to 25 hours a week as part of my dissertation research on children's worlds. As a partner, you'll have the opportunity to shape the research so that it is useful to your work.</p>
+      <img class="illo" src="kids-board-game-gym.jpg" alt="Watercolor illustration of six children sitting in a circle on a gym floor, playing a board game.">
+    </div>
+
+    <ul class="facts">
+      <li><strong>25 hours / week</strong><span>or fewer, at your program</span></li>
+      <li><strong>Up to 18 months</strong><span>a semester and a summer would also be fine</span></li>
+      <li><strong>No Cost to You</strong><span>funded by the Wenner-Gren Foundation</span></li>
+      <li><strong>K–5+</strong><span>the age group I hope to work with</span></li>
+    </ul>
+
+    <div class="secs">
+      <section class="sec">
+        <h2>What I'm Offering</h2>
+        <div>
+          <p>What I'm offering is first and foremost a no-cost extra hand for your program every day. I'll apply my skills in whatever ways you find useful.</p>
+        </div>
+      </section>
+
+      <section class="sec">
+        <h2>What I Can Help With</h2><img class="float" style="left:calc(100% - 0.8rem); top:-3.45rem; width:8.25rem; --r:6deg" src="clipboard-checklist.jpg" alt="">
+        <div class="trio">
+          <div>
+            <h3>With kids</h3>
+            <ul class="dots"><li>Homework help</li><li>Running an activity</li><li>Coaching a sport</li></ul>
+          </div>
+          <div>
+            <h3>Around the program</h3>
+            <ul class="dots"><li>Setup and cleanup</li><li>Outreach</li><li>Errands</li></ul>
+          </div>
+          <div>
+            <h3>Behind the scenes</h3>
+            <ul class="dots"><li>Program evaluation</li><li>Grant writing</li><li>Curriculum development</li></ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="sec">
+        <h2>A Little About Me</h2><img class="float" style="left:-4.45rem; top:9.35rem; width:12.1rem; --r:-5deg" src="hands-on-worksheet.jpg" alt="">
+        <div>
+          <p>I live in Los Angeles and grew up in Southern California. I hold a master’s in education, and have spent a decade working in afterschool programs, elementary schools, and summer camps, including as a site manager, learning coordinator, and special education paraprofessional. <button class="jump" data-goto="background">See my K–12 background</button></p>
+          <p>I have also been involved in community organizing around issues like housing, gentrification, and mutual aid.</p>
+          <p>Currently, I am a Ph.D. Candidate in Sociocultural Anthropology. My research focuses on the ways communities, and children in particular, care for each other. I pay attention to how the things we do every day for each other are connected to struggles for social equality.</p>
+        </div>
+      </section>
+
+      <section class="sec">
+        <h2>The Research</h2><img class="float" style="left:-7.4rem; top:8rem; width:16rem; --r:-4deg" src="findings.jpg" alt="">
+        <div>
+          <p>I'm interested in learning how kids take care of each other and their communities outside of school time.</p>
+          <p>How involved your program wants to be in the research, and if you would like anything to come out of it that directly benefits your program or answers your own questions, is up to you. As a host, you would have the opportunity to shape the research if you would like: the questions, the ground rules, and what gets written up and left out.</p>
+          <p>The findings can be something that you can share with families and funders. I can translate findings into a news article, public reports, staff materials, advocacy briefs, or training.</p>
+          <p><button class="jump" data-goto="research">Read about the research</button></p>
+        </div>
+      </section>
+
+      <section class="sec">
+        <h2>How This Partnership Is Funded</h2>
+        <div>
+          <p><strong>My time and support are at no cost to you.</strong> My research is funded by the Wenner-Gren Foundation and supervised by my university.</p>
+        </div>
+      </section>
+
+      <section class="sec">
+        <h2>Is Your Program a Good Fit?</h2><img class="float" style="left:-9rem; top:7rem; width:14.85rem; --r:-3deg" src="couch-with-backpacks.jpg" alt=""><img class="float" style="left:calc(100% - 4.4rem); top:-7.4rem; width:9.3rem; --r:-4deg" src="mesh-bag-of-balls.jpg" alt=""><img class="float" style="left:calc(100% - 0.4rem); top:9.6rem; width:13.2rem; --r:3deg" src="playground-slide-climber.jpg" alt="">
+        <div>
+          <p>A good fit might be:</p>
+          <ul class="checks">
+            <li>Any kind of youth program or space: a sports league, an arts or maker program, a homework club, a rec center, a library, a community garden, and more</li>
+            <li>Community-based</li>
+            <li>Home to a steady group of K–5+ kids who are there multiple days each week</li>
+            <li>Open during the school year and the summer</li>
+            <li>A place with some unstructured play, hanging-out or activity time, where kids interact with each other and move freely</li>
+          </ul>
+          <p>It’s completely fine if the program has older kids as well.</p>
+        </div>
+      </section>
+    </div>
+
+    <section class="talk">
+      <div>
+        <h2>Curious? Let's Talk</h2>
+        <p>If any of this sounds interesting, I'd love to hear about your program, what it needs, and any questions you have for me.</p>
+      </div>
+      <p class="ways">
+        <a href="tel:+17147669602">Call or text (714) 766-9602</a>
+        <a href="mailto:ryanhaas@utexas.edu">ryanhaas@utexas.edu</a>
+      </p>
+    </section>
+  </div>
+
+  <!-- ================= My K–12 Background ================= -->
+  <div class="panel" data-c="ochre" id="panel-background" role="tabpanel" aria-labelledby="tab-background" hidden>
+    <h2 class="panel-name">My K–12 Background</h2>
+
+    <div class="lead-row scene craft">
+      <div>
+        <p class="lead">I have spent a decade working in afterschool programs, elementary schools, and summer camps, including as a site manager, learning coordinator, and special education paraprofessional. I hold a master’s in education, and have also been involved in community organizing around issues like housing, gentrification, and mutual aid.</p>
+      </div>
+      <img class="illo" src="craft-table-illustration.jpg" alt="Watercolor illustration of an adult and three children making a paper craft together at a table.">
+    </div>
+
+    <div class="secs">
+      <section class="sec">
+        <h2>Skills</h2>
+        <div class="duo">
+          <div>
+            <h3>With kids</h3>
+            <ul class="dots">
+              <li>Homework help and tutoring, <span style="white-space:nowrap">K–12</span></li>
+              <li>Reading instruction and intervention</li>
+              <li>Individualized academic and social-emotional support</li>
+              <li>Running a game, craft, or activity</li>
+              <li>Soccer coaching and refereeing</li>
+              <li>Community circle facilitation</li>
+              <li>Restorative justice based conflict mediation</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Behind the scenes</h3>
+            <ul class="dots">
+              <li>Grant writing</li>
+              <li>Lesson planning and literacy curriculum</li>
+              <li>Program design and evaluation</li>
+              <li>Family communication and parent engagement</li>
+              <li>Data entry</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="sec">
+        <h2>Work Experience with Kids</h2>
+        <div>
+          <div class="job">
+            <div class="when">2023–2026</div>
+            <div>
+              <h3>Volunteer Tutor</h3>
+              <p class="where">VICTORY Tutoring, Austin, TX</p>
+              <p class="what">One-on-one tutor across four semesters. At the director's request, conducted a program evaluation, wrote an assets and needs report, and advised program development strategy.</p>
+            </div>
+          </div>
+          <div class="job">
+            <div class="when">2022–2023</div>
+            <div>
+              <h3>Volunteer</h3>
+              <p class="where">Skid Row Learning Center (School on Wheels), Los Angeles</p>
+              <p class="what">Helped reopen and enroll an afterschool site for recently immigrated and unhoused K–8 kids. Tutored and led small-group learning activities.</p>
+            </div>
+          </div>
+          <div class="job">
+            <div class="when">2021–2022</div>
+            <div>
+              <h3>Afterschool Site Manager</h3>
+              <p class="where">Sunrise of Philadelphia, Philadelphia</p>
+              <p class="what">Set up and enrolled a school-based program for 90 K–6 students, and hired and trained a team of seven.</p>
+            </div>
+          </div>
+          <div class="job">
+            <div class="when">2019–2020</div>
+            <div>
+              <h3>Founding Volunteer</h3>
+              <p class="where">Mighty Writers West Philadelphia, Mantua, Philadelphia</p>
+              <p class="what">Helped open a new site in the Mantua Square public housing complex: built relationships with kids and families, tutored, worked closely with staff.</p>
+            </div>
+          </div>
+          <div class="job">
+            <div class="when">2016–2017</div>
+            <div>
+              <h3>Student Learning and Support Coordinator</h3>
+              <p class="where">Leonard R. Flynn Elementary, San Francisco Unified</p>
+              <p class="what">Carried a caseload of five elementary students needing individualized academic, social, and emotional support, working with them across the whole school day. Coached them one-on-one in self-advocacy and resilience, and coordinated between teachers, afterschool staff, administration, and wrap-around services.</p>
+            </div>
+          </div>
+          <div class="job">
+            <div class="when">2014–2019</div>
+            <div>
+              <h3>Afterschool Programs Associate</h3>
+              <p class="where">826 Valencia, San Francisco</p>
+              <p class="what">Co-led afterschool programming for 80 students and designed an intensive support program for 12, including systems to track progress. Worked closely with parents, connected students with outside resources. Supervised volunteers. Coordinated summer camp.</p>
+            </div>
+          </div>
+          <div class="job">
+            <div class="when">2013–2015<br>2021–now</div>
+            <div>
+              <h3>College Counselor</h3>
+              <p class="where">Every Student Matters, remote</p>
+              <p class="what">Coach about ten students a year through college applications: deadlines, essays, school choice, scholarships.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="sec">
+        <h2>Clearances and Trainings</h2>
+        <ul class="checks two">
+          <li>Background check</li>
+          <li>Live Scan / DOJ fingerprints</li>
+          <li>CA mandated reporter</li>
+          <li>Human subjects research and ethics</li>
+          <li>California child abuse training (general; sports and recreation; volunteers)</li>
+          <li>Praesidium child abuse risk management</li>
+          <li>CPR/AED and First Aid (child and adult)</li>
+          <li>De-escalation and crisis intervention</li>
+          <li>Restorative justice</li>
+          <li>Trauma-informed care</li>
+          <li>Positive behavioral supports and interventions</li>
+        </ul>
+      </section>
+
+      <section class="sec">
+        <h2>Education</h2>
+        <div>
+          <div class="job">
+            <div class="when">2022–now</div>
+            <div>
+              <h3>Ph.D. Candidate, Anthropology</h3>
+              <p class="where">University of Texas at Austin</p>
+              <p class="what">Teaching assistant for seven undergraduate courses at UT Austin; previously assistant instructor and TA at Penn GSE.</p>
+            </div>
+          </div>
+          <div class="job">
+            <div class="when">2018</div>
+            <div>
+              <h3>M.S.Ed., Teaching and Learning</h3>
+              <p class="where">University of Pennsylvania, Graduate School of Education</p>
+            </div>
+          </div>
+          <div class="job">
+            <div class="when">2013</div>
+            <div>
+              <h3>B.A., Creative Writing</h3>
+              <p class="where">The Colorado College</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <!-- ================= About the Research ================= -->
+  <div class="panel" data-c="blue" id="panel-research" role="tabpanel" aria-labelledby="tab-research" hidden>
+    <h2 class="panel-name">About the Research</h2>
+
+    <p class="lead">I'm interested in learning how kids take care of each other and their community outside of school.</p>
+
+    <figure class="picture">
+      <img src="fieldwork.jpg" alt="Ryan sitting in the grass beside a child, in front of a row of townhouses.">
+    </figure>
+
+    <div class="secs">
+      <section class="sec">
+        <h2>My Approach to Research</h2>
+        <div>
+          <p>I build research partnerships at the speed of trust. They grow slowly, out of relationships, as we work out what, if anything, makes sense for your organization and for me.</p>
+          <p>It starts with a conversation and a visit. Then I'm happy to just show up as a volunteer for several weeks as we decide if it is a good fit. We can talk about where I can be most helpful, and what questions, if any, you'd want the research to explore.</p>
+          <p>I also think carefully about what it means for a community to have someone around who is also a researcher, and how that might feel to kids, families, and staff. Only after we know each other, and only if it feels right to each relationship, do I pose the question: “Hey, could I write some of this down, and maybe write a book about it?”</p>
+        </div>
+      </section>
+
+      <section class="sec">
+        <h2>Why I Do This Research</h2><img class="float" style="left:-6rem; top:6.8rem; width:10.5rem; --r:-3deg" src="tying-a-sneaker.jpg" alt="">
+        <div>
+          <p>I believe that children are uniquely kind, caring and creative in ways that we can all learn from as we strive to build a more socially just world.</p>
+          <p>I also believe more caring cities can be made in small, ordinary ways: by showing up, being useful, and letting a community shape me as much as I hope to learn from it.</p>
+          <p>For me, research is an opportunity to be useful to a community on their terms and uplift children's voices and perspectives so that we all can learn from them.</p>
+        </div>
+      </section>
+
+      <section class="sec">
+        <h2>What Me Researching Looks Like</h2><img class="float" style="left:calc(100% - 6rem); top:8.6rem; width:13.2rem; --r:5deg" src="open-notebook-and-pen.jpg" alt="">
+        <div class="with-sketch">
+          <p>To answer my/our questions, I participate in programming, alongside children, staff, and volunteers. While I'm participating, I might jot down some notes about what I'm seeing, hearing, or being told to write down. At the end of the day, I also write a journal entry about the day, and maybe some specific things that felt important.</p>
+          <ul class="nos">
+            <li>No interviews</li>
+            <li>No surveys</li>
+            <li>No experiments</li>
+            <li>No changes to programming or staff's schedules</li>
+          </ul>
+          
+        </div>
+      </section>
+
+      <section class="sec">
+        <h2>What Is Anthropology?</h2>
+        <div>
+          <p>Anthropology is the study of people's cultures and societies. Anthropologists try to understand the ways that things happening every day in people's lives are connected to bigger-picture stuff, like racism, gender, immigration, belonging, community, feelings of home, and more.</p>
+        </div>
+      </section>
+
+      <section class="sec">
+        <h2>What Do Anthropologists Do?</h2>
+        <div>
+          <p>Biologists use microscopes to look at cells. Historians read old newspapers. Psychologists run experiments.</p>
+          <p>Anthropologists learn by spending a long time in a community (sometimes years!) listening to what people think, participating in events and activities, and finding ways to help out or contribute things that people in the community want.</p>
+        </div>
+      </section>
+
+      <section class="sec">
+        <h2>How Is This Research Supervised?</h2>
+        <div>
+          <p>I have IRB approval from my home university to conduct research with children in an afterschool space. This means that a board of experts on research ethics has reviewed my proposed research methods and decided that it is safe and poses minimal to no risk to children and families.</p>
+          <p>This research is also supervised by my faculty committee at the University of Texas at Austin: <a href="https://liberalarts.utexas.edu/anthropology/faculty/pstrong">Dr. Pauline Strong</a>, <a href="https://liberalarts.utexas.edu/sca/faculty/amr8294">Dr. Ashanté Reese</a>, and <a href="https://liberalarts.utexas.edu/sca/faculty/ifbs416">Dr. Kevin Foster</a>.</p>
+        </div>
+      </section>
+    </div>
+  </div>
+  </main>
+
+  <footer class="foot">
+    <span>Ryan Haas</span>
+    <a href="tel:+17147669602">(714) 766-9602</a>
+    <a href="mailto:ryanhaas@utexas.edu">ryanhaas@utexas.edu</a>
+  </footer>
+</div>
+
+<script>
+(function () {
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('[role="tab"]'));
+  var ids = tabs.map(function (t) { return t.getAttribute("aria-controls").replace("panel-", ""); });
+
+  function show(id, focus) {
+    if (ids.indexOf(id) === -1) id = ids[0];
+    tabs.forEach(function (t) {
+      var on = t.getAttribute("aria-controls") === "panel-" + id;
+      t.setAttribute("aria-selected", on ? "true" : "false");
+      t.tabIndex = on ? 0 : -1;
+      document.getElementById(t.getAttribute("aria-controls")).hidden = !on;
+      if (on && focus) t.focus();
+    });
+  }
+  function go(id, focus) {
+    show(id, focus);
+    try { history.replaceState(null, "", "#" + id); } catch (e) {}
+  }
+  tabs.forEach(function (t, i) {
+    t.addEventListener("click", function () { go(ids[i]); });
+    t.addEventListener("keydown", function (e) {
+      var n = e.key === "ArrowRight" ? i + 1 : e.key === "ArrowLeft" ? i - 1 : null;
+      if (n === null) return;
+      e.preventDefault();
+      go(ids[(n + ids.length) % ids.length], true);
+    });
+  });
+  Array.prototype.forEach.call(document.querySelectorAll("[data-goto]"), function (b) {
+    b.addEventListener("click", function () {
+      go(b.getAttribute("data-goto"));
+      document.querySelector(".tabs").scrollIntoView();
+    });
+  });
+  window.addEventListener("hashchange", function () { show(location.hash.slice(1)); });
+  show(location.hash.slice(1));
+})();
+</script>
+</body>
+</html>
